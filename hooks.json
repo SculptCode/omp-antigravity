@@ -1,0 +1,48 @@
+{
+  "omp-session-init": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python scripts/omp_hooks.py SessionStart",
+        "timeout": 5
+      }
+    ]
+  },
+  "omp-safety-and-loop-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/omp_hooks.py PreToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "omp-tool-telemetry": {
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/omp_hooks.py PostToolUse",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
+  "omp-turn-context": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python scripts/omp_hooks.py PreInvocation",
+        "timeout": 5
+      }
+    ]
+  }
+}

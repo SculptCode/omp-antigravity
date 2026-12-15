@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "omp-memory": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/omp_memory_mcp.py",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

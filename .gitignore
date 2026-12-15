@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Release artifacts & local runtime state
+dist/
+*.zip
+*.tar.gz
+*.sha256
+*.db
+*.db-wal
+*.db-shm
+.omp_hook_state_*.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+{
+  "name": "omp-antigravity",
+  "displayName": "OMP for Antigravity",
+  "version": "1.0.3",
+  "description": "Oh My Pi (OMP)-inspired multi-agent orchestration, selective skills, SQLite+FTS5 persistent memory, context handoff hygiene, and lifecycle safety hooks built natively for Antigravity.",
+  "logo": "assets/logo.svg",
+  "homepage": "https://github.com/SculptCode/omp-antigravity",
+  "repository": "https://github.com/SculptCode/omp-antigravity",
+  "author": {
+    "name": "SculptCode",
+    "url": "https://github.com/SculptCode"
+  },
+  "suggestedPrompts": [
+    "Decompose this complex task into parallel research and implementation tracks using OMP orchestration",
+    "Review my recent changes for security, correctness, and edge cases with the OMP reviewer",
+    "Recall project decisions and lessons learned from OMP memory and continue the active task"
+  ]
+}
